@@ -304,6 +304,8 @@ Where the open standards behind agentic commerce are developed.
 
 Announcements from the last weeks, each with the original source and a short analysis for merchants.
 
+- **2026-12-24** · [India asks who is responsible when an AI agent goes too far: what the consultation means for merchants](https://innovateindia.mygov.in/ai-consultation/) · [Analysis](https://www.agentic-commerce.sh/en/news/india-ai-agent-liability-consultation-payments/)
+- **2026-12-24** · [PYMNTS and PayPal: 31% would send their AI shopping agent to another store if their pay later option is missing](https://www.pymnts.com/consumer-insights/2026/121-million-consumers-would-tell-ai-shopping-agents-to-switch-stores-or-skip-a-purchase-over-bnpl/) · [Analysis](https://www.agentic-commerce.sh/en/news/pymnts-paypal-bnpl-ai-shopping-agents-survey/)
 - **2026-12-23** · [OpenAI explains how ChatGPT search ranks results: three factors for web pages, a different list for merchants](https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization) · [Analysis](https://www.agentic-commerce.sh/en/news/chatgpt-search-ranking-factors-relevance-recency-intent/)
 - **2026-12-22** · [Mercari lets Meta’s Muse sell for its users: the AI agent can list items and move prices by up to 20%](https://about.mercari.com/press/news/articles/20261222_muse/) · [Analysis](https://www.agentic-commerce.sh/en/news/mercari-meta-muse-ai-agent-sells-listings/)
 - **2026-12-22** · [OneBank AI Card: what AI agents bought in the first two weeks, and five places where their payments get stuck](https://smartbank.co.jp/news/agenticcommerce_partner/) · [Analysis](https://www.agentic-commerce.sh/en/news/onebank-ai-card-ai-agent-payments-declined/)
